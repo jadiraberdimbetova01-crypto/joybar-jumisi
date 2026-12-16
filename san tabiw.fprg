@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="san tabiw"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 01:19:22 "/>
+        <attribute name="created" value="OFRhcTtERVNLVE9QLUtFNkI5Uzc7MjAyNi0xMi0xNjsiMDE6MTI6MTEgIjsyNTcz"/>
+        <attribute name="edited" value="OFRhcTtERVNLVE9QLUtFNkI5Uzc7MjAyNi0xMi0xNjsiMDE6MTk6MjIgIjsxOzI2OTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jasirinSan, san" type="Integer" array="False" size=""/>
+            <assign variable="jasirinSan" expression="67"/>
+            <input variable="san"/>
+            <if expression="jasirinSan == san">
+                <then>
+                    <output expression="&quot;duris taptin&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;taba almadin,jasirinSan:&amp; 67&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
